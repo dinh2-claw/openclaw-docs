@@ -1,0 +1,23 @@
+title: OpenClaw Setup Guide
+description: Step-by-step tutorials for setting up OpenClaw - your personal AI assistant
+theme: minima
+baseurl: /openclaw-docs
+url: https://dinh2-claw.github.io
+author: OpenClaw Community
+show_excerpts: true
+
+# Social links
+github_username: dinh2-claw
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Navigation
+header_pages:
+  - index.md
+  - tutorials.md
+  - resources.md
